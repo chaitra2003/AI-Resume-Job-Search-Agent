@@ -39,6 +39,24 @@ The application uses a locally running Large Language Model (LLM) through Ollama
 - Monitor interview, offer and rejection counts.
 - Visualize job application progress.
 
+## Application Screenshots
+
+### 1. AI Resume & Job Analyzer
+![Resume Analyzer](screenshots/resume-analyzer.png)
+
+### 2. Resume Improvement Assistant
+![Resume Improvement](screenshots/resume-improvement.png)
+
+### 3. AI Interview Preparation
+![Interview Preparation](screenshots/interview-preparation.png)
+
+### 4. Job Application Tracker
+![Application Tracker](screenshots/application-tracker.png)
+
+### 5. Application Dashboard
+![Application Dashboard](screenshots/application-dashboard.png)
+
+
 ## Technologies Used
 
 - Python 3.12
