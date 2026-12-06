@@ -150,6 +150,15 @@ The project uses Qwen2.5:3b through Ollama. The model runs locally on the user's
 
 Job applications are submitted manually by the user.
 
+## System Architecture
+
+The following diagram illustrates the overall architecture and workflow of the AI Resume & Job Search Agent.
+
+<p align="center">
+  <img src="assets/architecture-diagram.png" width="100%" alt="AI Resume and Job Search Agent Architecture">
+</p>
+
+
 ## Future Enhancements
 
 - Online deployment.
