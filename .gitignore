@@ -1,0 +1,19 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Personal application data
+applications.csv
+
+# Private resume documents
+*.pdf
+*.docx
+
+# Local backup files
+app_backup*.py
