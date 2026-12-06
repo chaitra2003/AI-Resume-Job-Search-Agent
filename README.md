@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/project-banner.png" width="100%">
+</p>
 # AI Resume & Job Search Agent
 
 ## Project Overview
@@ -60,8 +62,8 @@ The application uses a locally running Large Language Model (LLM) through Ollama
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd AIA
+git clone https://github.com/chaitra2003/AI-Resume-Job-Search-Agent.git
+cd AI-Resume-Job-Search-Agent
 ```
 
 ### Step 2: Install dependencies
